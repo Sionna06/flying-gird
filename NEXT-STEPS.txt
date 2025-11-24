@@ -1,0 +1,80 @@
+================================================================================
+                    NEXT STEPS AFTER DOWNLOADING NODE.JS
+================================================================================
+
+You said you downloaded Node.js. Now you need to:
+
+STEP 1: INSTALL NODE.JS (Run the installer)
+--------------------------------------------
+1. Find the downloaded file (usually in your Downloads folder)
+   - It will be named something like: node-v20.x.x-x64.msi
+   
+2. DOUBLE-CLICK the file to RUN the installer
+   - Don't just download it - you must RUN it!
+
+3. Follow the installation wizard:
+   - Click "Next" on all screens
+   - Accept the license agreement
+   - Keep the default installation path
+   - Make sure "Add to PATH" is checked (it should be by default)
+   - Click "Install"
+   - Wait for installation to complete
+   - Click "Finish"
+
+STEP 2: RESTART YOUR COMPUTER
+------------------------------
+This is VERY IMPORTANT! Node.js won't work until you restart.
+
+1. Save all your work
+2. Restart your computer
+3. Wait for it to fully boot up
+
+STEP 3: VERIFY INSTALLATION
+----------------------------
+1. After restart, open a NEW terminal/command prompt
+   - Close any old terminals first!
+   
+2. Type: node --version
+   - You should see: v20.x.x (or similar version number)
+   - If you see an error, Node.js is not installed correctly
+
+3. Type: npm --version
+   - You should see: 10.x.x (or similar version number)
+
+STEP 4: INSTALL PROJECT DEPENDENCIES
+-------------------------------------
+1. Open terminal in your project folder:
+   "C:\Users\simra\OneDrive\Documents\internet tools"
+
+2. Type: npm install
+   - This will take 2-5 minutes
+   - Wait for it to finish (you'll see "added XXX packages")
+
+STEP 5: START THE GAME
+-----------------------
+1. Type: npm start
+   - Your browser will automatically open
+   - The game will appear at: http://localhost:3000
+   - You can now play the game!
+
+================================================================================
+                    QUICK CHECKLIST:
+================================================================================
+
+[ ] 1. Ran the Node.js installer (not just downloaded)?
+[ ] 2. Restarted your computer after installing?
+[ ] 3. Opened a NEW terminal after restart?
+[ ] 4. Verified: node --version works?
+[ ] 5. Ran: npm install (in project folder)?
+[ ] 6. Ran: npm start (in project folder)?
+[ ] 7. Game opened in browser?
+
+================================================================================
+
+If node --version still doesn't work after restarting:
+→ The installer may not have completed
+→ Try running the installer again
+→ Make sure you're running it as Administrator
+
+================================================================================
+

@@ -1,0 +1,51 @@
+================================================================================
+                    COMMANDS TO RUN YOUR GAME
+================================================================================
+
+STEP 1: Install Dependencies (First time only - takes 3-5 minutes)
+--------------------------------------------------------------------
+Copy and paste this command in your terminal:
+
+   npm install
+
+IMPORTANT: 
+- Wait for it to finish completely
+- Don't cancel or close the terminal
+- You'll see "added XXX packages" when done
+- This only needs to be done once
+
+STEP 2: Start the Game
+-----------------------
+After npm install finishes, run this command:
+
+   npm start
+
+This will:
+- Start the React development server
+- Open your browser automatically
+- Show the game at http://localhost:3000
+
+STEP 3: Play the Game
+---------------------
+- Press SPACE to start and jump
+- Use ← → arrow keys to move horizontally
+- Avoid the green pipes!
+- Score points by passing through gaps
+
+STEP 4: Stop the Game
+---------------------
+Press Ctrl+C in the terminal to stop the server
+
+================================================================================
+                    QUICK REFERENCE:
+================================================================================
+
+First time setup:
+   1. npm install        (wait for it to finish)
+   2. npm start          (game opens in browser)
+
+Every time after:
+   Just run: npm start
+
+================================================================================
+

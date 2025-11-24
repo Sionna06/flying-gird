@@ -1,0 +1,74 @@
+================================================================================
+                    SIMPLE NODE.JS INSTALLATION GUIDE
+================================================================================
+
+NO, YOU DON'T NEED TO WRITE ANY CODE IN NODE.JS!
+
+Node.js is just a program that runs in the background. Once installed, it works
+automatically. You don't need to write anything or link anything manually.
+
+================================================================================
+                    WHAT YOU NEED TO DO:
+================================================================================
+
+STEP 1: FIND THE DOWNLOADED FILE
+---------------------------------
+Look in your Downloads folder for a file named:
+   node-v20.x.x-x64.msi
+   (or similar - it will have "node" in the name and end with .msi)
+
+STEP 2: RUN THE INSTALLER
+--------------------------
+1. DOUBLE-CLICK the .msi file
+2. A window will pop up asking for permission - click "Yes"
+3. Click "Next" on all screens
+4. Click "Install" 
+5. Wait for it to finish (takes 1-2 minutes)
+6. Click "Finish"
+
+STEP 3: RESTART YOUR COMPUTER
+------------------------------
+This is REQUIRED! Node.js won't work until you restart.
+
+1. Save all your work
+2. Click Start → Restart
+3. Wait for computer to fully boot up
+
+STEP 4: TEST IF IT WORKED
+---------------------------
+1. After restart, open a NEW terminal/command prompt
+   (Close any old terminals first!)
+
+2. Type: node --version
+   - If you see: v20.x.x → SUCCESS! ✅
+   - If you see an error → Installation didn't work
+
+3. Type: npm --version
+   - If you see: 10.x.x → SUCCESS! ✅
+
+STEP 5: INSTALL YOUR PROJECT
+-----------------------------
+Once node --version works, in your project folder run:
+
+   npm install
+
+Then:
+
+   npm start
+
+================================================================================
+                    COMMON MISTAKES:
+================================================================================
+
+❌ Just downloading the file (not running it)
+❌ Not restarting computer after installing
+❌ Using an old terminal (need to open a new one)
+❌ Thinking you need to write code in Node.js (you don't!)
+
+✅ Run the installer
+✅ Restart computer
+✅ Open new terminal
+✅ Use npm commands
+
+================================================================================
+

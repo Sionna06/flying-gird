@@ -1,0 +1,71 @@
+================================================================================
+                    HOW TO RUN YOUR REACT GAME
+================================================================================
+
+❌ STOP! You are trying to run Game.js directly - THIS WON'T WORK!
+
+Game.js is a React component file. You CANNOT run it directly with Node.js.
+
+================================================================================
+                    WHAT YOU NEED TO DO:
+================================================================================
+
+STEP 1: INSTALL NODE.JS (You haven't done this yet!)
+------------------------------------------------------
+1. Go to: https://nodejs.org/
+2. Click the green "Download Node.js (LTS)" button
+3. Run the downloaded file (node-vXX.X.X-x64.msi)
+4. Click "Next" through all the installation steps
+5. RESTART YOUR COMPUTER (very important!)
+
+STEP 2: VERIFY NODE.JS IS INSTALLED
+------------------------------------
+1. Open a NEW terminal/command prompt
+2. Type: node --version
+3. You should see something like: v18.17.0
+4. If you see an error, Node.js is not installed correctly
+
+STEP 3: INSTALL PROJECT DEPENDENCIES
+-------------------------------------
+1. Open terminal in your project folder:
+   "C:\Users\simra\OneDrive\Documents\internet tools"
+2. Type: npm install
+3. Wait for it to finish (takes 2-5 minutes)
+
+STEP 4: START THE GAME
+-----------------------
+1. In the same terminal, type: npm start
+2. Your browser will automatically open
+3. The game will appear at: http://localhost:3000
+
+================================================================================
+                    IMPORTANT NOTES:
+================================================================================
+
+✅ DO THIS:
+   - Install Node.js from nodejs.org
+   - Run "npm install" (first time only)
+   - Run "npm start" to play the game
+
+❌ DON'T DO THIS:
+   - Don't run "node Game.js" (won't work!)
+   - Don't try to run individual React files
+   - Don't skip restarting after installing Node.js
+
+================================================================================
+                    QUICK CHECKLIST:
+================================================================================
+
+[ ] 1. Installed Node.js from nodejs.org?
+[ ] 2. Restarted computer after installing?
+[ ] 3. Opened NEW terminal and verified: node --version works?
+[ ] 4. Ran: npm install (in project folder)?
+[ ] 5. Ran: npm start (in project folder)?
+[ ] 6. Game opened in browser?
+
+================================================================================
+
+If you're stuck, read: START-HERE.md
+
+================================================================================
+

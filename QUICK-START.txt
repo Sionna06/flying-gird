@@ -1,0 +1,38 @@
+================================================================================
+                    QUICK START - COPY & PASTE THESE COMMANDS
+================================================================================
+
+OPTION 1: Use the batch file (Easiest!)
+----------------------------------------
+Just double-click: START-GAME.bat
+
+OPTION 2: Manual commands
+--------------------------
+Copy and paste these commands ONE BY ONE in your terminal:
+
+1. Add Node.js to PATH (needed each time you open a new terminal):
+   $env:PATH += ";C:\Program Files\nodejs"
+
+2. Start the game:
+   npm start
+
+That's it! The game will open in your browser automatically.
+
+================================================================================
+                    IF YOU GET "npm is not recognized":
+================================================================================
+
+This means Node.js is not in your PATH. Run this first:
+
+   $env:PATH += ";C:\Program Files\nodejs"
+
+Then try npm start again.
+
+================================================================================
+                    TO STOP THE GAME:
+================================================================================
+
+Press Ctrl+C in the terminal
+
+================================================================================
+
